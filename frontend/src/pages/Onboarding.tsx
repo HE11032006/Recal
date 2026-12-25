@@ -176,7 +176,7 @@ export default function Onboarding() {
           </div>
           {error && (
             <div className="animate-fade-in border border-error/40 bg-error-container/30 rounded p-space-md text-body-sm text-error">
-              {error} — le cycle cloud planifié prend le relai.
+              {error}. Le cycle cloud planifié prend le relai.
             </div>
           )}
         </div>

@@ -84,7 +84,7 @@ const BASE_URL: string =
 
 // Clé API injectée au build (VITE_API_KEY). Absente en dev local :
 // aucun header envoyé, le backend local reste ouvert.
-// Dans le bundle packagé la clé est lisible par extraction — protection
+// Dans le bundle packagé la clé est lisible par extraction. Protection
 // anti-abus occasionnels uniquement. Les vrais remparts coûts sont le
 // rate-limit (429) et le quota quotidien partagé via DynamoDB.
 const API_KEY: string =
