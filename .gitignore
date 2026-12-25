@@ -26,6 +26,8 @@ node_modules/
 dist/
 out/
 release/
+.wrangler/
+.dev.vars*
 
 # IDE and OS
 .vscode/
