@@ -1,4 +1,4 @@
-import { GITHUB_URL } from "../links";
+import { DESIGNER_URL } from "../links";
 
 export function Footer() {
   return (
@@ -8,25 +8,18 @@ export function Footer() {
 
       <div className="relative z-10 w-full max-w-6xl mx-auto px-page-margin pb-gutter-lg flex flex-wrap items-center justify-between gap-gutter-md text-light-on-primary">
         <span className="font-title text-title-lg">Recal</span>
-        <nav aria-label="Footer navigation" className="flex flex-wrap items-center gap-gutter-lg font-body text-body-md">
-          <a href="#faq" className="hover:underline underline-offset-4 transition-opacity duration-state-change hover:opacity-80">
-            FAQ
-          </a>
+        <p className="font-body text-body-md">
+          Design by{" "}
           <a
-            href={GITHUB_URL}
+            href={DESIGNER_URL}
             target="_blank"
             rel="noopener noreferrer"
             className="hover:underline underline-offset-4 transition-opacity duration-state-change hover:opacity-80"
           >
-            GitHub
-          </a>
-          <a href="#top" className="hover:underline underline-offset-4 transition-opacity duration-state-change hover:opacity-80">
-            Mentions légales
-          </a>
-          <a href="#top" className="hover:underline underline-offset-4 transition-opacity duration-state-change hover:opacity-80">
-            Confidentialité
-          </a>
-        </nav>
+            Euloge
+          </a>{" "}
+          for hackathon
+        </p>
       </div>
     </footer>
   );
