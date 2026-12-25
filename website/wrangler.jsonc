@@ -1,7 +1,9 @@
 {
-  "name": "recal-website",
+  "$schema": "./node_modules/wrangler/config-schema.json",
+  "name": "recal",
   "compatibility_date": "2026-12-25",
   "assets": {
-    "directory": "./dist"
+    "directory": "./dist",
+    "not_found_handling": "single-page-application"
   }
 }
